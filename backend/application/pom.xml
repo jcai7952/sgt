@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.sgt</groupId>
+        <artifactId>sgt-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>sgt-application</artifactId>
+    <name>SGT Application</name>
+    <description>启动模块 - Spring Boot 主入口</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-search</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-ad</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-recommend</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-behavior</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.sgt</groupId>
+            <artifactId>sgt-admin</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <skip>false</skip>
+                    <classifier>exec</classifier>
+                </configuration>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>

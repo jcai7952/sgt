@@ -1,0 +1,64 @@
+# ============================================================
+# SGT 搜广推项目 — Git Ignore
+# ============================================================
+
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+*.logs
+
+# --- Node.js / Frontend ---
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+frontend/npm-debug.log*
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- Environment ---
+.env.local
+.env.*.local
+*.env.local
+
+# --- Temp / Build Artifacts ---
+*.log
+build-err.log
+build*.log
+docker-*.log
+backend-error.log
+backend.log
+frontend-error.log
+frontend.log
+temp-*.jar
+$null
+*-errors.txt
+*-err.txt
+
+# --- Memory (kept separate, not for git) ---
+.workbuddy/
+
+# --- Spring Boot ---
+application-local.yml

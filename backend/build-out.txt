@@ -1,0 +1,188 @@
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-common:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-search:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-ad:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-recommend:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-behavior:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-admin:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-user:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-order:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-application:jar:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ com.sgt:sgt-parent:1.0.0-SNAPSHOT, C:\Users\b1370\Desktop\搜广推项目demo\backend\pom.xml, line 131, column 21
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for com.sgt:sgt-parent:pom:1.0.0-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-compiler-plugin is missing. @ line 131, column 21
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] SGT Parent                                                         [pom]
+[INFO] SGT Common                                                         [jar]
+[INFO] SGT Search Service                                                 [jar]
+[INFO] SGT Ad Service                                                     [jar]
+[INFO] SGT Recommend Service                                              [jar]
+[INFO] SGT Behavior Service                                               [jar]
+[INFO] SGT Admin Service                                                  [jar]
+[INFO] SGT User Service                                                   [jar]
+[INFO] SGT Order Service                                                  [jar]
+[INFO] SGT Application                                                    [jar]
+[INFO] 
+[INFO] -------------------------< com.sgt:sgt-parent >-------------------------
+[INFO] Building SGT Parent 1.0.0-SNAPSHOT                                [1/10]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-4: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.9.14
+[INFO] Latest version of plugin org.apache.maven.plugins:maven-compiler-plugin failed compatibility check
+[INFO] Looking for compatible RELEASE version of plugin org.apache.maven.plugins:maven-compiler-plugin
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-3: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-3 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-4 is not met by current version 3.9.14
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-2: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-2 has unmet prerequisites: 
+	Required Maven version 4.0.0-rc-2 is not met by current version 3.9.14
+[WARNING] Ignoring incompatible plugin version 4.0.0-beta-1: 
+The plugin org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-1 has unmet prerequisites: 
+	Required Maven version 4.0.0-beta-3 is not met by current version 3.9.14
+[INFO] Selected plugin org.apache.maven.plugins:maven-compiler-plugin:3.15.0
+[INFO] 
+[INFO] -------------------------< com.sgt:sgt-common >-------------------------
+[INFO] Building SGT Common 1.0.0-SNAPSHOT                                [2/10]
+[INFO]   from common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-common ---
+[INFO] skip non existing resourceDirectory C:\Users\b1370\Desktop\搜广推项目demo\backend\common\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] -------------------------< com.sgt:sgt-search >-------------------------
+[INFO] Building SGT Search Service 1.0.0-SNAPSHOT                        [3/10]
+[INFO]   from search-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-search ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-search ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] ---------------------------< com.sgt:sgt-ad >---------------------------
+[INFO] Building SGT Ad Service 1.0.0-SNAPSHOT                            [4/10]
+[INFO]   from ad-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-ad ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-ad ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] -----------------------< com.sgt:sgt-recommend >------------------------
+[INFO] Building SGT Recommend Service 1.0.0-SNAPSHOT                     [5/10]
+[INFO]   from recommend-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-recommend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-recommend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] ------------------------< com.sgt:sgt-behavior >------------------------
+[INFO] Building SGT Behavior Service 1.0.0-SNAPSHOT                      [6/10]
+[INFO]   from behavior-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-behavior ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-behavior ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] -------------------------< com.sgt:sgt-admin >--------------------------
+[INFO] Building SGT Admin Service 1.0.0-SNAPSHOT                         [7/10]
+[INFO]   from admin-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-admin ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-admin ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --------------------------< com.sgt:sgt-user >--------------------------
+[INFO] Building SGT User Service 1.0.0-SNAPSHOT                          [8/10]
+[INFO]   from user-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-user ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-user ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] -------------------------< com.sgt:sgt-order >--------------------------
+[INFO] Building SGT Order Service 1.0.0-SNAPSHOT                         [9/10]
+[INFO]   from order-service\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-order ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-order ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug target 17] to target\classes
+[INFO] 
+[INFO] ----------------------< com.sgt:sgt-application >-----------------------
+[INFO] Building SGT Application 1.0.0-SNAPSHOT                          [10/10]
+[INFO]   from application\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ sgt-application ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ sgt-application ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for SGT Parent 1.0.0-SNAPSHOT:
+[INFO] 
+[INFO] SGT Parent ......................................... SUCCESS [  0.170 s]
+[INFO] SGT Common ......................................... SUCCESS [  2.185 s]
+[INFO] SGT Search Service ................................. SUCCESS [  0.257 s]
+[INFO] SGT Ad Service ..................................... SUCCESS [  0.256 s]
+[INFO] SGT Recommend Service .............................. SUCCESS [  0.227 s]
+[INFO] SGT Behavior Service ............................... SUCCESS [  0.238 s]
+[INFO] SGT Admin Service .................................. SUCCESS [  0.218 s]
+[INFO] SGT User Service ................................... SUCCESS [  0.351 s]
+[INFO] SGT Order Service .................................. SUCCESS [  8.351 s]
+[INFO] SGT Application .................................... SUCCESS [  0.625 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.554 s
+[INFO] Finished at: 2026-06-09T11:47:59+08:00
+[INFO] ------------------------------------------------------------------------
